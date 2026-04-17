@@ -10,7 +10,7 @@ define BOOST_POWER        = 94;
 define CANCEL_FRAME       = 135;
 define TRIGGER_WINDOW     = 58;
 define RESET_DELAY        = 45;
-define CURVE_FACTOR       = 1.8;
+define CURVE_FACTOR       = 2;      // Changed from 1.8 to 2 (integer)
 define RUMBLE_INTENSITY   = 55;
 define STICK_CLAMP        = 100;
 define MIN_VALUE          = -100;
@@ -25,7 +25,6 @@ int mode_active          = FALSE;
 int boost_applied        = FALSE;
 int reset_triggered      = FALSE;
 int curve_position       = 0;
-int rumble_phase         = 0;
 int stick_direction      = 0;
 int temp_value           = 0;
 int loop_index           = 0;
@@ -78,7 +77,7 @@ main {
     }
 
     apply_curve_adjust();
-    combo_run(RumblePattern);  // Changed from simulate_rumble()
+    combo_run(RumblePattern);
 }
 
 combo ReleaseTiming {
@@ -125,8 +124,8 @@ combo FlickChain {
     set_val(XB1_RS, stick_direction);
     wait(FLICK_SPEED);
     set_val(XB1_RS, -stick_direction / 2);
-    wait(FLICK_SPEED * 1.5);
-    set_val(XB1_RS, stick_direction * 0.8);
+    wait(FLICK_SPEED * 3 / 2);           // Changed from 1.5 to 3/2 (integer math)
+    set_val(XB1_RS, stick_direction * 4 / 5);  // Changed from 0.8 to 4/5 (integer math)
     wait(FLICK_SPEED);
     set_val(XB1_RS, 0);
     wait(50);
@@ -157,7 +156,6 @@ combo FullReset {
     wait(200);
 }
 
-// NEW combo to replace the simulate_rumble function
 combo RumblePattern {
     rumble(RUMBLE_A, RUMBLE_INTENSITY);
     wait(120);
@@ -181,5 +179,3 @@ function apply_curve_adjust() {
     curve_position = curve_position + CURVE_FACTOR;
     if(curve_position > 360) curve_position = 0;
 }
-
-// Original simulate_rumble function removed - no longer needed
