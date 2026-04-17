@@ -78,7 +78,7 @@ main {
     }
 
     apply_curve_adjust();
-    simulate_rumble();
+    combo_run(RumblePattern);  // Changed from simulate_rumble()
 }
 
 combo ReleaseTiming {
@@ -157,6 +157,14 @@ combo FullReset {
     wait(200);
 }
 
+// NEW combo to replace the simulate_rumble function
+combo RumblePattern {
+    rumble(RUMBLE_A, RUMBLE_INTENSITY);
+    wait(120);
+    rumble(RUMBLE_B, RUMBLE_INTENSITY / 2);
+    wait(120);
+}
+
 function apply_recoil_adjust() {
     temp_value = get_val(XB1_RY) + RECOIL_VERTICAL;
     if(temp_value > STICK_CLAMP) temp_value = STICK_CLAMP;
@@ -174,13 +182,4 @@ function apply_curve_adjust() {
     if(curve_position > 360) curve_position = 0;
 }
 
-function simulate_rumble() {
-    if(rumble_phase == 0) {
-        rumble(RUMBLE_A, RUMBLE_INTENSITY);
-        rumble_phase = 1;
-    } else if(rumble_phase == 1) {
-        rumble(RUMBLE_B, RUMBLE_INTENSITY / 2);
-        rumble_phase = 0;
-    }
-    wait(120);
-}
+// Original simulate_rumble function removed - no longer needed
