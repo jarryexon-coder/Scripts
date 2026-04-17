@@ -1,0 +1,517 @@
+# Cronus Zen Script Store - Complete Order Configuration
+# Updated: 2026-04-14
+# Includes all game scripts from your collection
+
+store_name: "Zen Controllers"
+currency: "USD"
+
+# Console options (radio selection)
+consoles:
+  - id: xbox_xs
+    name: "Xbox Series X|S"
+    price_modifier: 0
+  - id: ps5
+    name: "PlayStation 5"
+    price_modifier: 5
+  - id: ps4
+    name: "PlayStation 4"
+    price_modifier: 0
+  - id: nintendo_switch
+    name: "Nintendo Switch"
+    price_modifier: 5
+  - id: pc
+    name: "PC"
+    price_modifier: 0
+
+# ============================================
+# SCRIPT PACKS (Checkboxes)
+# ============================================
+
+script_packs:
+  # ----- ORIGINAL 7 PACKS (from earlier) -----
+  - id: nba2k
+    name: "NBA 2K"
+    scripts_count: 8
+    price: 29.99
+    button_slot: 1
+    features:
+      - "Adaptive green window (Hold LT + Tap X)"
+      - "Recoil reduction (Hold LT + Tap Y)"
+      - "Dribble chain (Double-tap B)"
+      - "Boost sequence (Hold LT)"
+      - "Turbo loop (Hold A)"
+
+  - id: callofduty
+    name: "Call of Duty"
+    scripts_count: 12
+    price: 34.99
+    button_slot: 2
+    features:
+      - "Anti-recoil (Hold LT + Tap R3)"
+      - "Slide cancel (Double-tap L3)"
+      - "Rapid fire (Hold LT + D-pad Up)"
+      - "Dropshot (Hold B while firing)"
+      - "Auto-tactical sprint"
+
+  - id: apexlegends
+    name: "Apex Legends"
+    scripts_count: 10
+    price: 39.99
+    button_slot: 3
+    features:
+      - "Weapon recoil profiles (Hold LT + Tap L3)"
+      - "Tap strafe macro (Hold LT + D-pad Right)"
+      - "Super glide (Jump + Crouch)"
+      - "Auto-sprint"
+      - "Strafe assist"
+
+  - id: fortnite
+    name: "Fortnite"
+    scripts_count: 6
+    price: 34.99
+    button_slot: 4
+    features:
+      - "Turbo build (Hold LT + Tap R3)"
+      - "One-button edit (Hold Circle + R2)"
+      - "Edit reset (Hold Circle + L2)"
+      - "Double movement"
+      - "90s macro (L1+R1)"
+
+  - id: warzone
+    name: "Warzone"
+    scripts_count: 8
+    price: 29.99
+    button_slot: 5
+    features:
+      - "Zero recoil (Hold LT + Tap R3)"
+      - "Slide cancel (Double-tap Circle/B)"
+      - "Snaking (Hold LT + D-pad Up)"
+      - "Auto-stim"
+      - "Dropshot"
+
+  - id: gtav
+    name: "GTA V"
+    scripts_count: 5
+    price: 24.99
+    button_slot: 6
+    features:
+      - "AFK grind (Hold LT + D-pad Right)"
+      - "Cayo Perico macro (Hold LT + L3)"
+      - "Car meet AFK (Hold LT + R3)"
+      - "Anti-idle (always on)"
+      - "All 31 cheats menu"
+
+  - id: roblox
+    name: "Roblox"
+    scripts_count: 4
+    price: 19.99
+    button_slot: 7
+    features:
+      - "Auto-clicker (Hold LT + Tap X)"
+      - "Aim assist (Hold LT + Tap R3)"
+      - "AFK grind macro (Hold LT + Tap Y)"
+      - "Bunny hop (Hold A)"
+      - "Humanized randomization"
+
+  # ----- NEW PACKS: SHOOTERS -----
+  - id: halomcc
+    name: "Halo: Master Chief Collection"
+    scripts_count: 6
+    price: 24.99
+    button_slot: 8
+    features:
+      - "No recoil (BR, DMR, AR)"
+      - "BXR / Double Shot macros"
+      - "Auto-scope on trigger pull"
+      - "No spread for automatics"
+      - "Vehicle turbo"
+
+  - id: gears5
+    name: "Gears 5"
+    scripts_count: 5
+    price: 24.99
+    button_slot: 9
+    features:
+      - "Wall bounce macro"
+      - "Perfect active reload"
+      - "Aim snap"
+      - "Rapid fire Hammerburst"
+      - "Roadie run toggle"
+
+  - id: gears2
+    name: "Gears of War 2"
+    scripts_count: 5
+    price: 19.99
+    button_slot: 10
+    features:
+      - "Wall bounce"
+      - "Perfect active reload"
+      - "Aim snap"
+      - "Rapid fire"
+
+  - id: gears4
+    name: "Gears of War 4"
+    scripts_count: 5
+    price: 19.99
+    button_slot: 11
+    features:
+      - "Wall bounce"
+      - "Perfect active reload"
+      - "Aim snap"
+      - "Rapid fire"
+
+  - id: gearsue
+    name: "Gears of War: Ultimate Edition"
+    scripts_count: 5
+    price: 19.99
+    button_slot: 12
+    features:
+      - "Wall bounce"
+      - "Perfect active reload"
+      - "Aim snap"
+      - "Rapid fire"
+
+  - id: splitgate
+    name: "Splitgate"
+    scripts_count: 5
+    price: 19.99
+    button_slot: 13
+    features:
+      - "Instant portal combo"
+      - "No recoil"
+      - "Bunny hop macro"
+      - "Railgun quick scope"
+      - "Auto-crouch"
+
+  - id: warframe
+    name: "Warframe"
+    scripts_count: 5
+    price: 24.99
+    button_slot: 14
+    features:
+      - "Bullet jump macro"
+      - "Melee turbo spam"
+      - "Slide attack macro"
+      - "AFK resource farm"
+      - "Ability spam"
+
+  - id: crossfirex
+    name: "CrossfireX"
+    scripts_count: 5
+    price: 19.99
+    button_slot: 15
+    features:
+      - "Weapon anti-recoil"
+      - "Rapid fire"
+      - "Auto-peek"
+      - "Drop shot"
+      - "Quick scope"
+
+  - id: enlisted
+    name: "Enlisted"
+    scripts_count: 5
+    price: 19.99
+    button_slot: 16
+    features:
+      - "Zero recoil"
+      - "Rapid fire"
+      - "Auto-lean"
+      - "Hold breath macro"
+      - "Auto-sprint"
+
+  - id: destiny
+    name: "Destiny (1 & 2)"
+    scripts_count: 5
+    price: 24.99
+    button_slot: 17
+    features:
+      - "Reload cancel macro"
+      - "Enhanced aim assist"
+      - "Anti-recoil"
+      - "Slide shot macro"
+      - "Rapid fire"
+
+  # ----- NEW PACKS: FIGHTING -----
+  - id: killerinstinct
+    name: "Killer Instinct (2013)"
+    scripts_count: 5
+    price: 19.99
+    button_slot: 18
+    features:
+      - "Ultra combo macro"
+      - "Shadow move shortcuts"
+      - "Instinct mode toggle"
+      - "Breaker prediction"
+      - "Combo assist"
+
+  - id: injustice
+    name: "Injustice: Gods Among Us"
+    scripts_count: 5
+    price: 19.99
+    button_slot: 19
+    features:
+      - "Clash macro"
+      - "Super move shortcut"
+      - "Zoning assist"
+      - "Combo strings"
+      - "Wake-up attack macro"
+
+  - id: mvci
+    name: "Marvel vs. Capcom Infinite"
+    scripts_count: 5
+    price: 19.99
+    button_slot: 20
+    features:
+      - "Infinite combo macro"
+      - "Stone surge macro"
+      - "Tag combo assist"
+      - "Hyper combo shortcut"
+      - "Air dash cancel"
+
+  - id: kof13
+    name: "The King of Fighters XIII"
+    scripts_count: 4
+    price: 14.99
+    button_slot: 21
+    features:
+      - "Desperation move shortcuts"
+      - "Drive cancel macro"
+      - "Neomax shortcut"
+      - "Auto-charge for charge characters"
+
+  - id: blazblue
+    name: "BlazBlue Cross Tag Battle"
+    scripts_count: 4
+    price: 14.99
+    button_slot: 22
+    features:
+      - "One-button distortion drives"
+      - "Cross combo macro"
+      - "Resonance mode assist"
+      - "Auto-recovery"
+
+  # ----- NEW PACKS: RACING -----
+  - id: forzah2
+    name: "Forza Horizon 2"
+    scripts_count: 5
+    price: 19.99
+    button_slot: 23
+    features:
+      - "Manual with clutch (auto-clutch)"
+      - "Drift macro"
+      - "Brake assist"
+      - "Anti-spin"
+      - "Auto-rewind"
+
+  - id: rennsport
+    name: "Rennsport (Sim Racing)"
+    scripts_count: 5
+    price: 24.99
+    button_slot: 24
+    features:
+      - "Perfect shift (auto-blip)"
+      - "ABS macro"
+      - "Traction control"
+      - "Launch control"
+      - "Pit limiter macro"
+
+  # ----- NEW PACKS: ACTION/ADVENTURE -----
+  - id: gtav_iv
+    name: "GTA IV"
+    scripts_count: 5
+    price: 19.99
+    button_slot: 25
+    features:
+      - "Swing glitch macro"
+      - "Auto-heal"
+      - "Rapid fire"
+      - "Vehicle turbo"
+      - "Anti-idle"
+
+  - id: farcry2
+    name: "Far Cry 2"
+    scripts_count: 5
+    price: 14.99
+    button_slot: 26
+    features:
+      - "Auto heal"
+      - "No recoil"
+      - "Rapid fire"
+      - "Hold breath macro"
+      - "Auto-sprint"
+
+  - id: farcry_predator
+    name: "Far Cry Instincts Predator"
+    scripts_count: 4
+    price: 14.99
+    button_slot: 27
+    features:
+      - "Auto heal"
+      - "No recoil"
+      - "Rapid fire"
+      - "Feral dash macro"
+
+  - id: bioshock2
+    name: "Bioshock 2"
+    scripts_count: 5
+    price: 14.99
+    button_slot: 28
+    features:
+      - "Auto plasmid swap"
+      - "Rapid fire"
+      - "Auto-hack minigame"
+      - "Quick melee macro"
+      - "Infinite eve simulation"
+
+  - id: darksiders
+    name: "Darksiders (1-3)"
+    scripts_count: 4
+    price: 14.99
+    button_slot: 29
+    features:
+      - "One-button combo strings"
+      - "Auto dodge"
+      - "Rapid fire (Crossblade)"
+      - "Hold breath for puzzles"
+
+  - id: deadrising2
+    name: "Dead Rising 2"
+    scripts_count: 5
+    price: 14.99
+    button_slot: 30
+    features:
+      - "Auto-combo weapons"
+      - "Turbo melee"
+      - "Auto-jump kick"
+      - "Rapid fire"
+      - "AFK PP grinding"
+
+  - id: minecraftdungeons
+    name: "Minecraft Dungeons"
+    scripts_count: 5
+    price: 14.99
+    button_slot: 31
+    features:
+      - "Auto-attack"
+      - "Teleport macro (roll)"
+      - "AFK emerald farm"
+      - "Rapid fire ranged"
+      - "Auto-health potion"
+
+  # ----- NEW PACKS: SPORTS -----
+  - id: thps
+    name: "Tony Hawk's Pro Skater 1+2"
+    scripts_count: 5
+    price: 19.99
+    button_slot: 32
+    features:
+      - "Auto-combo (special tricks)"
+      - "Manual balance assist"
+      - "Grind balance macro"
+      - "Ollie North shortcut"
+      - "AFK XP grind"
+
+  - id: guitarhero
+    name: "Guitar Hero World Tour"
+    scripts_count: 4
+    price: 14.99
+    button_slot: 33
+    features:
+      - "Auto-strum"
+      - "Star power macro"
+      - "Hammer-on/pull-off assist"
+      - "Whammy automation"
+
+  # ----- NEW PACKS: INDIE / OTHER -----
+  - id: rollinghills
+    name: "Rolling Hills (Sushi Sim)"
+    scripts_count: 5
+    price: 9.99
+    button_slot: 34
+    features:
+      - "Auto-cook"
+      - "Customer assist (serve/clean)"
+      - "AFK income"
+      - "Rapid order dialogue"
+      - "Ingredient farming"
+
+  - id: aimlabs
+    name: "Aimlabs Training"
+    scripts_count: 5
+    price: 9.99
+    button_slot: 35
+    features:
+      - "Auto-start drills"
+      - "Recoil pattern training"
+      - "Flick shot macro"
+      - "Gridshot automation"
+      - "Benchmark routine"
+
+  - id: goat_simulator
+    name: "Goat Simulator"
+    scripts_count: 3
+    price: 9.99
+    button_slot: 36
+    features:
+      - "Auto-lick macro"
+      - "Headbutt turbo"
+      - "Bunny hop"
+
+  - id: idle_champions
+    name: "Idle Champions"
+    scripts_count: 3
+    price: 9.99
+    button_slot: 37
+    features:
+      - "Auto-click"
+      - "Ultimate ability spam"
+      - "AFK progression"
+
+  - id: castlevania_sotn
+    name: "Castlevania: SotN"
+    scripts_count: 5
+    price: 9.99
+    button_slot: 38
+    features:
+      - "One-button special moves"
+      - "Auto-shield rod combos"
+      - "Turbo attack"
+      - "Quick transform macros"
+      - "Auto-backdash"
+
+  # ----- GENERIC PACK FOR ALL OTHER INDIE GAMES -----
+  - id: indie_collection
+    name: "Indie & Retro Collection (25+ Games)"
+    scripts_count: 25
+    price: 49.99
+    button_slot: 39
+    features:
+      - "Scripts for Aaero, Farm Frenzy, A Hero and a Garden, Apples to Apples, Arcana Heart 3, Blind Postman, Capcom Arcade Stadium, Car Demolition Clicker, Castlestorm, Choice of Life, Cruz Brothers, Culdcept Saga, Energy Cycle, Escape Sequence, Goat Simulator, Heads Up, Lord of the Click, Mochi Mochi Boy, Mosaic, Neverwinter, Pacific Rim, Perfect Dark Zero, Psycho-Pass, Pukan Bye-Bye, Rare Replay, Slayaway Camp, Street Power Soccer, Super Ninja Miner, Touhou Luna Nights, World II Hunting Boss, Xbox Fitness, and more."
+      - "Basic macros (turbo, auto-sprint, anti-idle)"
+      - "Customizable button mappings"
+      - "Free updates as new indie scripts are added"
+
+# ============================================
+# CUSTOM SCRIPT DEVELOPMENT
+# ============================================
+custom_script:
+  enabled: true
+  base_price: 59.99
+  fields:
+    - label: "Describe your exact macros, timing, or button combos"
+      type: textarea
+      required: true
+    - label: "Target game and console"
+      type: text
+      required: true
+
+# ============================================
+# SHIPPING & POLICIES
+# ============================================
+shipping:
+  flat_rate: 5.99
+  free_threshold: 100
+  handling_days: 2
+  carrier: "USPS / UPS"
+
+disclaimer: "⚠️ These scripts modify controller inputs. Use in online multiplayer may violate game Terms of Service. Buyer assumes all risk. No refunds for account bans."

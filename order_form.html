@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head><title>Order Custom Zen Controller</title></head>
+<body>
+<h1>Custom Cronus Zen Controller</h1>
+<form action="/submit-order" method="post">
+  <label>Console:</label>
+  <select name="console">
+    <option>Xbox Series X|S</option>
+    <option>PlayStation 5</option>
+    <option>PlayStation 4</option>
+    <option>Nintendo Switch</option>
+    <option>PC</option>
+  </select><br>
+
+  <label>Script Packs:</label><br>
+  <input type="checkbox" name="pack" value="nba2k"> NBA 2K ($29.99)<br>
+  <input type="checkbox" name="pack" value="callofduty"> Call of Duty ($34.99)<br>
+  <input type="checkbox" name="pack" value="apexlegends"> Apex Legends ($39.99)<br>
+  <input type="checkbox" name="pack" value="fortnite"> Fortnite ($34.99)<br>
+  <input type="checkbox" name="pack" value="warzone"> Warzone ($29.99)<br>
+  <input type="checkbox" name="pack" value="gtav"> GTA V ($24.99)<br>
+  <input type="checkbox" name="pack" value="roblox"> Roblox ($19.99)<br>
+
+  <label>Custom script development?</label>
+  <input type="radio" name="custom" value="yes"> Yes
+  <input type="radio" name="custom" value="no" checked> No<br>
+
+  <label>Custom script notes:</label><br>
+  <textarea name="notes" rows="4" cols="50"></textarea><br>
+
+  <input type="submit" value="Place Order">
+</form>
+</body>
+</html>

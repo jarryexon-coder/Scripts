@@ -1,0 +1,141 @@
+
+## 🎮 Game Directory Details
+
+### Call of Duty
+**Location**: `CallOfDuty/Scripts/`
+**Features**: Anti-recoil, aim assist, rapid fire, slide cancel
+**Search Terms**: `COD Pro`, `aim assist`, `anti-recoil`
+
+### Apex Legends
+**Location**: `ApexLegends/Scripts/`
+**Features**: Anti-recoil patterns per weapon, strafe assist, tap-strafing
+**Search Terms**: `Apex anti-recoil`, `Apex GPC`, `tap strafe`
+
+### Fortnite
+**Location**: `Fortnite/Scripts/`
+**Features**: Turbo build, edit macros, aim assist, double movement
+**Search Terms**: `Fortnite build scripts`, `edit macros`, `double movement`
+
+### Warzone
+**Location**: `Warzone/Scripts/`
+**Features**: Weapon-specific anti-recoil, aim assist, slide cancel, dropshot
+**Search Terms**: `Warzone anti-recoil`, `slide cancel`, `aim assist`
+
+### GTA V
+**Location**: `GTAV/Scripts/`
+**Features**: AFK grinding, Cayo Perico macros, car meet AFK, anti-idle
+**Search Terms**: `GTA AFK`, `GTA Cayo Perico`, `GTA car meet`
+
+### Roblox
+**Location**: `Roblox/Scripts/`
+**Features**: Auto-click, aim assist for FPS games, grinding macros
+**Search Terms**: `Roblox auto-click`, `Roblox aim assist`
+
+
+CALL OF DUTY
+
+## 🎮 Button Mapping
+
+| Action | Button |
+|--------|--------|
+| Anti-Recoil Toggle | D-pad Up |
+| Slide Cancel | B + B |
+| Dropshot | Hold B while shooting |
+| Rapid Fire | Hold RT |
+
+## 🔧 Installation
+
+1. Download `.gpc` file from GitHub
+2. Place in `CallOfDuty/Scripts/`
+3. Open in Zen Studio
+4. Build and Run (F5)
+
+
+APEX LEGENDS
+
+## 🎮 Legend-Specific Settings
+
+| Legend | Feature |
+|--------|---------|
+| Pathfinder | Grapple macro |
+| Octane | Stim spam assist |
+| Wraith | Phase toggle |
+| Horizon | Lift strafe assist |
+
+## 🔧 Tuning for Apex
+
+Apex has unique recoil patterns per weapon. Use the Device Monitor to:
+1. Fire 30 rounds into a wall
+2. Observe the pattern
+3. Adjust vertical/horizontal values to compensate
+
+
+FORTNITE
+
+## 🔧 Edit Macro Timing
+
+```cpp
+define EDIT_HOLD_MS     = 45;   // Time to hold edit button
+define CONFIRM_DELAY    = 35;   // Time before confirming
+define RESET_DELAY      = 40;   // Reset timing
+
+
+WARZONE
+
+## 🎮 Movement Macros
+
+| Macro | Button Combo | Use |
+|-------|--------------|-----|
+| Slide Cancel | Circle + Circle + X | Reset tac sprint |
+| Snaking | Crouch spam | Evasive movement |
+| Bunny Hop | Jump spam | Momentum carry |
+
+## 🔧 Quick Tuning
+
+```cpp
+// Slide Cancel Timing
+define TAC_SPRINT_DELAY = 250;  // ms before slide cancel
+define CANCEL_WAIT      = 150;  // ms between actions
+
+
+GTA
+CARMEET
+// LSCM Reputation Farming
+combo CarMeetAFK {
+    set_val(PS4_R2, 100);   // Accelerate
+    wait(30000);            // 30 seconds
+    set_val(PS4_R2, 0);
+    wait(5000);
+    set_val(PS4_L2, 100);   // Brake/Reverse
+    wait(30000);
+    set_val(PS4_L2, 0);
+    wait(5000);
+}
+
+
+CAYO PERICO
+1. Start in Kosatka
+2. Enable script
+3. Auto-runs setups:
+   - Weapon loadout
+   - Vehicle entry
+   - Equipment
+   - Disruption (optional)
+
+
+GRINDING GAMES
+// Auto-click with random delays to avoid detection
+combo GrindClick {
+    set_val(XB1_A, 100);
+    wait(50 + random(25));
+    set_val(XB1_A, 0);
+    wait(100 + random(50));
+}
+
+
+ROBLOX
+// Roblox console settings
+define SENSITIVITY_X    = 40;
+define SENSITIVITY_Y    = 40;
+define DEADZONE         = 15;
+

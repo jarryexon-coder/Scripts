@@ -1,0 +1,37 @@
+// Basic Cronus Zen Script Template
+// Created: [Date]
+// For: [Game/Console]
+// Description: [What this script does]
+
+// ========== DEFINES (Configurable Settings) ==========
+define FEATURE_ENABLED    = TRUE;
+define TRIGGER_SENSITIVITY = 20;
+
+// ========== VARIABLES ==========
+int active = FALSE;
+int counter = 0;
+
+// ========== INIT ==========
+init {
+    // Runs once when script loads
+}
+
+// ========== MAIN LOOP ==========
+main {
+    // Runs continuously
+    if(get_val(XB1_RT) > TRIGGER_SENSITIVITY) {
+        // Add your logic here
+    }
+}
+
+// ========== COMBOS ==========
+combo ExampleCombo {
+    set_val(XB1_A, 100);
+    wait(50);
+    set_val(XB1_A, 0);
+}
+
+// ========== FUNCTIONS ==========
+function exampleFunction() {
+    // Reusable code here
+}
